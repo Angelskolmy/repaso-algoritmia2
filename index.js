@@ -7,7 +7,11 @@ import {
 
 import {
     reto02
-}from "./retos/reto02.js"  
+}from "./retos/reto02.js"   
+
+import {
+    report03
+}from "./retos/reto03.js"  
 
 
 while(true){  
@@ -60,7 +64,7 @@ while(true){
     } 
 
     else if(VarBUclador == 3){ 
-
+        report03()
         continue
     }
 
